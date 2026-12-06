@@ -1,9 +1,10 @@
 # 1 - High-Precision Bond Pricing Engine
 
-- **Candidate Name:** Tamiri Sri Durga Priya
-- **Institution & Roll Identifier:** VIT AP University | 23BCE9881
-- **GitHub Repository Link:** https://github.com/Sri-Durga-Priya/bond-pricing-engine
-- **Target Commit Hash:** 6d31cc25c198e9137fea39d075a332b4ec3e5a49
+- **Candidate Name:** 
+Madanu Sowmya
+- **Institution & Roll Identifier:** VIT AP University | 23BCE9788
+- **GitHub Repository Link:** https://github.com/sowmyamadanu/bond-pricing-engine
+- **Target Commit Hash:** 
 
 ## 1. Problem Definition
 Indian corporate bond and Non-Convertible Debenture (NCD) desks price INR instruments from messy vendor CSV and JSON feeds. Inputs contain varying headers, mixed date and number formats, zero/negative yields, stub periods, matured bonds, missing terms, and ~30% malformed rows. The engine must never guess missing contract terms, never fail a batch on bad rows, and always emit deterministic outputs in input order with SHA-256 verification.
